@@ -22,15 +22,20 @@
     android:layout_height="match_parent"
     android:icon="@drawable/ic_enterprise_blue">
 
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/customToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/set_up_management_header"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
-
-        <com.google.android.material.appbar.MaterialToolbar
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:title="@string/set_up_management_header" />
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/customToolbar"
+        app:layout_constraintBottom_toTopOf="@+id/llBottomBtns">
 
         <TextView
             android:id="@+id/managed_account_desc"
@@ -80,6 +85,7 @@
     </LinearLayout>
 
   <LinearLayout
+      android:id="@+id/llBottomBtns"
       android:layout_width="match_parent"
       android:layout_height="wrap_content"
       app:layout_constraintBottom_toBottomOf="parent"

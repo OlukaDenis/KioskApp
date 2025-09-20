@@ -22,10 +22,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.afwsamples.testdpc" />
+                  <option name="mobileSdkAppId" value="1:319086000852:android:2ee31192f1d2d10aa91941" />
+                  <option name="projectId" value="denis-portfolio" />
+                  <option name="projectNumber" value="319086000852" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

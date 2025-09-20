@@ -1,0 +1,122 @@
+{
+  "project_info": {
+    "project_number": "319086000852",
+    "firebase_url": "https://denis-portfolio.firebaseio.com",
+    "project_id": "denis-portfolio",
+    "storage_bucket": "denis-portfolio.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319086000852:android:2ee31192f1d2d10aa91941",
+        "android_client_info": {
+          "package_name": "com.afwsamples.testdpc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319086000852-k77lbpbstbsat1g9rnc3ed7un9cfgrdl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.afwsamples.testdpc",
+            "certificate_hash": "85db0ad8dd716a3e0006936e7a27810c6c50dbac"
+          }
+        },
+        {
+          "client_id": "319086000852-b24s0esrh02jjnsh40484ju6khhtqklc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRZXM6nACvHqsDrFyVEfJr-72ZV3iuPFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319086000852-b24s0esrh02jjnsh40484ju6khhtqklc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319086000852:android:3aaf34f834ffe26aa91941",
+        "android_client_info": {
+          "package_name": "com.interswitchug.bluetoothprinter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319086000852-1fi6peea0ll5kpda6t5u662sas90qkk8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.interswitchug.bluetoothprinter",
+            "certificate_hash": "b410e484b535cc4e101cfd29142e7f56bf843eb8"
+          }
+        },
+        {
+          "client_id": "319086000852-b24s0esrh02jjnsh40484ju6khhtqklc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRZXM6nACvHqsDrFyVEfJr-72ZV3iuPFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319086000852-b24s0esrh02jjnsh40484ju6khhtqklc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319086000852:android:1ca3db6510b1803ea91941",
+        "android_client_info": {
+          "package_name": "com.interswitchug.mpossdk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319086000852-lpoj4kqlh748n8qkh9uh9jl2aec076q1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.interswitchug.mpossdk",
+            "certificate_hash": "b410e484b535cc4e101cfd29142e7f56bf843eb8"
+          }
+        },
+        {
+          "client_id": "319086000852-b24s0esrh02jjnsh40484ju6khhtqklc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRZXM6nACvHqsDrFyVEfJr-72ZV3iuPFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319086000852-b24s0esrh02jjnsh40484ju6khhtqklc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
