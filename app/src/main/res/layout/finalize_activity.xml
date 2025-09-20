@@ -27,7 +27,7 @@
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <com.google.android.material.appbar.MaterialToolbar
+        <Toolbar
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:title="@string/finish_setup"/>
@@ -114,7 +114,7 @@
         </RelativeLayout>
     </LinearLayout>
 
-    <com.google.android.material.button.MaterialButton
+    <Button
         android:id="@+id/btnFinish"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

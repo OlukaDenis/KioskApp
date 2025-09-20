@@ -26,6 +26,7 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
+import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
 import com.afwsamples.testdpc.common.LaunchIntentUtil;
@@ -57,7 +58,7 @@ public class FinalizeActivity extends Activity {
     setContentView(R.layout.finalize_activity);
 
 
-    MaterialButton nextButton = findViewById(R.id.btnFinish);
+    Button nextButton = findViewById(R.id.btnFinish);
     nextButton.setOnClickListener(this::onNavigateNext);
 
     // This is just a user friendly shortcut to the policy management screen of this app.

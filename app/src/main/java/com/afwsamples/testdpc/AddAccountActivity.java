@@ -37,6 +37,7 @@ import android.os.UserManager;
 import android.text.TextUtils;
 import android.util.Log;
 import android.view.View;
+import android.widget.Button;
 import android.widget.EditText;
 import android.widget.RadioGroup;
 import android.widget.Toast;
@@ -74,7 +75,7 @@ public class AddAccountActivity extends Activity {
     mDevicePolicyManager = (DevicePolicyManager) getSystemService(Context.DEVICE_POLICY_SERVICE);
     mAdminComponentName = DeviceAdminReceiver.getComponentName(this);
 
-    MaterialButton nextButton = findViewById(R.id.button_next);
+    Button nextButton = findViewById(R.id.button_next);
     nextButton.setOnClickListener(this::onNavigateNext);
 
     Bundle extras = getIntent().getExtras();

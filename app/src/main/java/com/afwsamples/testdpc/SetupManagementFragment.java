@@ -42,6 +42,7 @@ import android.os.PersistableBundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.ImageButton;
 import android.widget.ImageView;
@@ -76,7 +77,7 @@ public class SetupManagementFragment extends Fragment
 
   private TextView mSetupManagementMessage;
   private RadioGroup mSetupOptions;
-  private MaterialButton mNavigationNextButton;
+  private Button mNavigationNextButton;
   private CheckBox mSkipUserConsent;
   private CheckBox mSkipEncryption;
   private CheckBox mKeepAccountMigrated;
@@ -107,7 +108,7 @@ public class SetupManagementFragment extends Fragment
 
     mNavigationNextButton = view.findViewById(R.id.button_next);
     mNavigationNextButton.setOnClickListener(this::onNavigateNext);
-    MaterialButton exitBtn = view.findViewById(R.id.button_exit);
+    Button exitBtn = view.findViewById(R.id.button_exit);
     exitBtn.setOnClickListener(this::onNavigateBack);
 
 
