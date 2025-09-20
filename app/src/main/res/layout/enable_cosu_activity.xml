@@ -15,22 +15,59 @@
  limitations under the License.
 -->
 
-<com.google.android.setupdesign.SetupWizardLayout
+<androidx.constraintlayout.widget.ConstraintLayout
         xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:app="http://schemas.android.com/apk/res-auto"
         android:id="@+id/setup_wizard_layout"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        app:sucHeaderText="@string/setup_cosu">
+        android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:title="@string/setup_cosu"
+        app:layout_constraintTop_toTopOf="parent"/>
+
     <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="0dp"
             android:orientation="vertical"
-            style="@style/contentContainer">
+            style="@style/contentContainer"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toTopOf="@+id/llBottomBtn">
+
         <TextView
                 android:id="@+id/status_text"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 style="@style/containerText" />
     </LinearLayout>
-</com.google.android.setupdesign.SetupWizardLayout>
+
+    <LinearLayout
+        android:id="@+id/llBottomBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:weightSum="10">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_exit"
+            android:layout_width="0dp"
+            android:layout_weight="5"
+            android:layout_marginEnd="5dp"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_next"
+            android:layout_width="0dp"
+            android:layout_weight="5"
+            android:layout_marginStart="8dp"
+            android:layout_height="wrap_content"
+            android:text="Next"
+            />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -14,24 +14,26 @@
     See the License for the specific language governing permissions and
     limitations under the License.
 -->
-<com.google.android.setupdesign.GlifLayout
+<androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/setup_wizard_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:icon="@drawable/ic_enterprise_blue"
-    app:sucHeaderText="@string/set_up_management_header">
+    android:icon="@drawable/ic_enterprise_blue">
 
     <LinearLayout
-        style="@style/SudContentFrame"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical">
 
+        <com.google.android.material.appbar.MaterialToolbar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:title="@string/set_up_management_header" />
+
         <TextView
             android:id="@+id/managed_account_desc"
-            style="@style/SudDescription.Glif"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/managed_account_message"
@@ -39,7 +41,6 @@
 
         <TextView
             android:id="@+id/managed_account_name"
-            style="@style/SudDescription.Glif"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:paddingBottom="@dimen/content_padding_between_text"
@@ -47,7 +48,6 @@
 
         <TextView
             android:id="@+id/setup_management_message_id"
-            style="@style/SudDescription.Glif"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/setup_management_message" />
@@ -78,4 +78,30 @@
         <include layout="@layout/provisioning_params_display" />
 
     </LinearLayout>
-</com.google.android.setupdesign.GlifLayout>
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:weightSum="10">
+
+      <com.google.android.material.button.MaterialButton
+          android:id="@+id/button_exit"
+          android:layout_width="0dp"
+          android:layout_weight="5"
+          android:layout_marginEnd="5dp"
+          android:layout_height="wrap_content"
+          android:text="Exit"
+        />
+      <com.google.android.material.button.MaterialButton
+          android:id="@+id/button_next"
+          android:layout_width="0dp"
+          android:layout_weight="5"
+          android:layout_marginStart="8dp"
+          android:layout_height="wrap_content"
+          android:text="Next"
+          />
+  </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

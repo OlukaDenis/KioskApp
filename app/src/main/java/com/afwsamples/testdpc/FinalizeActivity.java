@@ -32,16 +32,11 @@ import com.afwsamples.testdpc.common.LaunchIntentUtil;
 import com.afwsamples.testdpc.common.ThemeUtil;
 import com.afwsamples.testdpc.common.Util;
 import com.afwsamples.testdpc.provision.ProvisioningUtil;
-import com.google.android.setupcompat.template.FooterBarMixin;
-import com.google.android.setupcompat.template.FooterButton;
-import com.google.android.setupcompat.util.WizardManagerHelper;
-import com.google.android.setupdesign.GlifLayout;
+import com.google.android.material.button.MaterialButton;
 
 public class FinalizeActivity extends Activity {
 
   private static final String TAG = FinalizeActivity.class.getSimpleName();
-
-  private GlifLayout mSetupWizardLayout;
 
   @Override
   protected void onCreate(Bundle savedInstanceState) {
@@ -59,20 +54,11 @@ public class FinalizeActivity extends Activity {
         return;
     }
 
-    // get default theme string from suw intent extra and set the Theme.
-    ThemeUtil.setTheme(this, getIntent().getStringExtra(WizardManagerHelper.EXTRA_THEME));
-
     setContentView(R.layout.finalize_activity);
-    mSetupWizardLayout = findViewById(R.id.setup_wizard_layout);
-    FooterBarMixin mixin = mSetupWizardLayout.getMixin(FooterBarMixin.class);
-    FooterButton finishButton =
-        new FooterButton.Builder(this)
-            .setText(R.string.finish_button)
-            .setListener(this::onNavigateNext)
-            .setButtonType(FooterButton.ButtonType.NEXT)
-            .setTheme(R.style.SudGlifButton_Primary)
-            .build();
-    mixin.setPrimaryButton(finishButton);
+
+
+    MaterialButton nextButton = findViewById(R.id.btnFinish);
+    nextButton.setOnClickListener(this::onNavigateNext);
 
     // This is just a user friendly shortcut to the policy management screen of this app.
     ImageView appIcon = findViewById(R.id.app_icon);

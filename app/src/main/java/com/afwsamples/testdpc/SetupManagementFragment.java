@@ -52,9 +52,7 @@ import com.afwsamples.testdpc.common.ColorPicker;
 import com.afwsamples.testdpc.common.LaunchIntentUtil;
 import com.afwsamples.testdpc.common.ProvisioningStateUtil;
 import com.afwsamples.testdpc.common.Util;
-import com.google.android.setupcompat.template.FooterBarMixin;
-import com.google.android.setupcompat.template.FooterButton;
-import com.google.android.setupdesign.GlifLayout;
+import com.google.android.material.button.MaterialButton;
 import java.security.SecureRandom;
 import java.util.Collections;
 import java.util.Set;
@@ -78,7 +76,7 @@ public class SetupManagementFragment extends Fragment
 
   private TextView mSetupManagementMessage;
   private RadioGroup mSetupOptions;
-  private FooterButton mNavigationNextButton;
+  private MaterialButton mNavigationNextButton;
   private CheckBox mSkipUserConsent;
   private CheckBox mSkipEncryption;
   private CheckBox mKeepAccountMigrated;
@@ -104,30 +102,14 @@ public class SetupManagementFragment extends Fragment
     }
 
     View view = inflater.inflate(R.layout.setup_management_fragment, container, false);
-    GlifLayout layout = view.findViewById(R.id.setup_wizard_layout);
-
-    FooterBarMixin mixin = layout.getMixin(FooterBarMixin.class);
 
     Context context = getActivity();
 
-    FooterButton nextButton =
-        new FooterButton.Builder(context)
-            .setText(R.string.sud_next_button_label)
-            .setListener(this::onNavigateNext)
-            .setButtonType(FooterButton.ButtonType.NEXT)
-            .setTheme(R.style.SudGlifButton_Primary)
-            .build();
-    FooterButton exitButton =
-        new FooterButton.Builder(context)
-            .setText(R.string.exit)
-            .setListener(this::onNavigateBack)
-            .setButtonType(FooterButton.ButtonType.OTHER)
-            .setTheme(R.style.SudGlifButtonBar_Stackable)
-            .build();
-    mixin.setPrimaryButton(nextButton);
-    mixin.setSecondaryButton(exitButton);
+    mNavigationNextButton = view.findViewById(R.id.button_next);
+    mNavigationNextButton.setOnClickListener(this::onNavigateNext);
+    MaterialButton exitBtn = view.findViewById(R.id.button_exit);
+    exitBtn.setOnClickListener(this::onNavigateBack);
 
-    mNavigationNextButton = nextButton;
 
     mSetupManagementMessage = (TextView) view.findViewById(R.id.setup_management_message_id);
     mSetupOptions = (RadioGroup) view.findViewById(R.id.setup_options);

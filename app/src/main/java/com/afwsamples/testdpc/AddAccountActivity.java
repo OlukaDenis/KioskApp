@@ -74,20 +74,6 @@ public class AddAccountActivity extends Activity {
     mDevicePolicyManager = (DevicePolicyManager) getSystemService(Context.DEVICE_POLICY_SERVICE);
     mAdminComponentName = DeviceAdminReceiver.getComponentName(this);
 
-    // get default theme string from suw intent extra and set the Theme.
-//    ThemeUtil.setTheme(this, getIntent().getStringExtra(WizardManagerHelper.EXTRA_THEME));
-//
-//    setContentView(R.layout.activity_add_account);
-//    GlifLayout layout = findViewById(R.id.setup_wizard_layout);
-//    FooterBarMixin mixin = layout.getMixin(FooterBarMixin.class);
-//    mixin.setPrimaryButton(
-//        new FooterButton.Builder(this)
-//            .setText(R.string.sud_next_button_label)
-//            .setListener(this::onNavigateNext)
-//            .setButtonType(FooterButton.ButtonType.NEXT)
-//            .setTheme(R.style.SudGlifButton_Primary)
-//            .build());
-
     MaterialButton nextButton = findViewById(R.id.button_next);
     nextButton.setOnClickListener(this::onNavigateNext);
 

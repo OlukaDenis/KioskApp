@@ -39,8 +39,8 @@ import com.afwsamples.testdpc.DeviceAdminReceiver;
 import com.afwsamples.testdpc.R;
 import com.afwsamples.testdpc.common.PackageInstallationUtils;
 import com.afwsamples.testdpc.policy.locktask.KioskModeActivity;
-import com.google.android.setupdesign.SetupWizardLayout;
-import com.google.android.setupdesign.view.NavigationBar;
+import com.google.android.material.button.MaterialButton;
+
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.InputStream;
@@ -85,11 +85,18 @@ public class EnableCosuActivity extends Activity {
     }
 
     setContentView(R.layout.enable_cosu_activity);
-    SetupWizardLayout layout = (SetupWizardLayout) findViewById(R.id.setup_wizard_layout);
-    NavigationBar navigationBar = layout.getNavigationBar();
-    navigationBar.getNextButton().setVisibility(View.GONE);
-    navigationBar.getBackButton().setVisibility(View.GONE);
-    layout.showProgressBar();
+
+//    SetupWizardLayout layout = (SetupWizardLayout) findViewById(R.id.setup_wizard_layout);
+//    NavigationBar navigationBar = layout.getNavigationBar();
+//    navigationBar.getNextButton().setVisibility(View.GONE);
+//    navigationBar.getBackButton().setVisibility(View.GONE);
+//    layout.showProgressBar();
+
+    MaterialButton nextButton = findViewById(R.id.button_next);
+    nextButton.setOnClickListener(v -> nextButton.setVisibility(View.GONE));
+    MaterialButton exitBtn = findViewById(R.id.button_exit);
+    exitBtn.setOnClickListener(v -> exitBtn.setVisibility(View.GONE));
+
     mStatusText = (TextView) findViewById(R.id.status_text);
 
     mDownloadManager = (DownloadManager) getSystemService(Context.DOWNLOAD_SERVICE);
