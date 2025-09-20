@@ -87,7 +87,7 @@ public class DeviceAdminReceiver extends android.app.admin.DeviceAdminReceiver {
     }
   }
 
-  /* TODO(b/210723613): fix build version and re-add it
+   // TODO(b/210723613): fix build version and re-add it
   @Override
   @TargetApi(VERSION_CODES.S)
   public void onOperationSafetyStateChanged(Context context, int reasonType, boolean safe) {
@@ -104,7 +104,6 @@ public class DeviceAdminReceiver extends android.app.admin.DeviceAdminReceiver {
     String message = context.getString(R.string.safety_operations_change_message, reason, status);
     showToast(context, message);
   }
-  */
 
   @TargetApi(VERSION_CODES.N)
   @Override
