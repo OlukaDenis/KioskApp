@@ -66,6 +66,7 @@ dependencies {
     implementation libs.appcompat
     implementation libs.material
     implementation libs.activity
+    implementation libs.fragment
     implementation libs.constraintlayout
     implementation libs.firebase.crashlytics
     testImplementation libs.junit

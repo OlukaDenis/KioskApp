@@ -70,12 +70,13 @@ public class AddAccountActivity extends Activity {
   @Override
   protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_add_account);
 
     mUserManager = (UserManager) getSystemService(Context.USER_SERVICE);
     mDevicePolicyManager = (DevicePolicyManager) getSystemService(Context.DEVICE_POLICY_SERVICE);
     mAdminComponentName = DeviceAdminReceiver.getComponentName(this);
 
-    Button nextButton = findViewById(R.id.button_next);
+    Button nextButton = findViewById(R.id.button_nxt);
     nextButton.setOnClickListener(this::onNavigateNext);
 
     Bundle extras = getIntent().getExtras();

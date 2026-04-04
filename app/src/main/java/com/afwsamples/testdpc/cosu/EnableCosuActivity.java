@@ -33,6 +33,7 @@ import android.os.ParcelFileDescriptor;
 import android.os.PersistableBundle;
 import android.util.Log;
 import android.view.View;
+import android.widget.Button;
 import android.widget.TextView;
 import android.widget.Toast;
 import com.afwsamples.testdpc.DeviceAdminReceiver;
@@ -92,9 +93,9 @@ public class EnableCosuActivity extends Activity {
 //    navigationBar.getBackButton().setVisibility(View.GONE);
 //    layout.showProgressBar();
 
-    MaterialButton nextButton = findViewById(R.id.button_next);
+    Button nextButton = findViewById(R.id.button_next);
     nextButton.setOnClickListener(v -> nextButton.setVisibility(View.GONE));
-    MaterialButton exitBtn = findViewById(R.id.button_exit);
+    Button exitBtn = findViewById(R.id.button_exit);
     exitBtn.setOnClickListener(v -> exitBtn.setVisibility(View.GONE));
 
     mStatusText = (TextView) findViewById(R.id.status_text);
